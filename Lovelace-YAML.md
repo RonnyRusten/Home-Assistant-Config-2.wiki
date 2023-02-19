@@ -33,11 +33,14 @@ The complete configuration that you need to put in configuration.yaml, or if you
 lovelace:
   mode: storage
   dashboards:
-    test-dashboard.yaml: #use hyphens (-) if you want more than one word in the name
+    test-dashboard: #use hyphens (-) if you want more than one word in the name
       mode: yaml
       title: Test dashboard
       icon: mdi:wizard-hat
       show_in_sidebar: true
       filename: test_dashboard.yaml
 ```
+When you have added this to your configuration.yaml, you need to restart Home Assistant.  
+After restarting Home Assistant, you have a dashboard in your sidepanel like this.
+
 You can read more about this in [the official documentation here](https://www.home-assistant.io/dashboards/dashboards/)
