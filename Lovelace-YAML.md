@@ -41,6 +41,8 @@ lovelace:
       filename: test_dashboard.yaml
 ```
 When you have added this to your configuration.yaml, you need to restart Home Assistant.  
-After restarting Home Assistant, you have a dashboard in your sidepanel like this.
+After restarting Home Assistant, you have a dashboard in your sidepanel like this.  
+
+
 
 You can read more about this in [the official documentation here](https://www.home-assistant.io/dashboards/dashboards/)
