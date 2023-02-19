@@ -31,7 +31,7 @@ This is done by adding something like this in your configuration.yaml
 The complete configuration that you need to put in configuration.yaml, or if you use packages, in a package is
 ```
 lovelace:
-  mode: yaml
+  mode: storage
   dashboards:
     test-dashboard.yaml: #use hyphens (-) if you want more than one word in the name
       mode: yaml
