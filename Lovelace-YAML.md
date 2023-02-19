@@ -4,8 +4,8 @@ It resembles the DRY principle, but there are some limitations that makes it a b
 
 I also uses packages for my configuration, so it's nice to be able to do all the configuration in Visual Studio Code.
 
-To get started, you need to enable YAML-mode for lovelace.
-This is done by adding a section to configuration.yaml, like this:
+To get started, you need to enable YAML-mode for lovelace.  
+This is done by adding a section to `configuration.yaml`, like this:
 
 ```
 lovelace:
