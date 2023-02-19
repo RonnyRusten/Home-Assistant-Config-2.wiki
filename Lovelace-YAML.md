@@ -42,6 +42,7 @@ lovelace:
 ```
 When you have added this to your configuration.yaml, you need to restart Home Assistant.  
 After restarting Home Assistant, you have a dashboard in your sidepanel like this.  
+![yamlDashboardSidePanel](https://user-images.githubusercontent.com/1955294/219981428-77064a82-83ae-4e15-92fd-0d246664875b.png)
 
 
 
