@@ -10,4 +10,4 @@ I will make a wiki page about this when I have the time.
 
 I recently discovered that you can write the configuration for your dashboards in yaml, and split the different views and cards into separate files.
 With a few custom integrations, you can even make template cards and pass data to them. That way you don't need to make a lot of similar cards with only a few differences.
-The wiki for my dashboard can be found [here](lovelace.yaml)
+The wiki for my dashboard can be found [here](lovelace-yaml)
